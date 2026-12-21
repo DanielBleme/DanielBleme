@@ -51,11 +51,13 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas**, com foco em **back-
 
 **Banco de dados**
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,mysql,mongodb,sqlserver" alt="PostgreSQL, MySQL, MongoDB, SQL Server" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SQL Server" title="SQL Server" />
 
 **Front-end e mobile**
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,angular,react,reactnative" alt="HTML, CSS, JavaScript, Angular, React, React Native" />
+<img src="https://skillicons.dev/icons?i=html,css,js,angular,react" alt="HTML, CSS, JavaScript, Angular, React" />
+
 
 **Cloud, DevOps e design**
 
