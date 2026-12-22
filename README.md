@@ -19,7 +19,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas**, com foco em **back-
 
 - 🔭 Trabalhando no **UrbanTrack**
 - 🌱 Aprendendo **desenvolvimento assistido por IA, orquestração de LLMs, fluxos multiagentes e automação com ferramentas de linha de comando**
-- 🤝 Buscando colaborações na **API de Mensageria**
+- 🤝 Cursando Análise e desenvolvimento de sistemas na **Puc Minas**
 - 🎯 Aberto a oportunidades de **estágio e vaga júnior**
 
 ## 🚀 Projetos em destaque
